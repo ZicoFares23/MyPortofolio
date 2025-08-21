@@ -1,126 +1,193 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio Fadio Zico Fareszy</title>
-  <link rel="stylesheet" href="./css/index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio — Fadio Zico Fareszy</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/index.css">
 </head>
+
 <body>
-  <header>
-    <nav>
-      <div class="logo">Fadio Zico</div>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#skills">Skill</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certificates">certificates</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <!-- Navbar -->
+  <header class="header" role="banner">
+    <nav class="nav" aria-label="Navigasi utama">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <a href="#home" class="brand-name">My Portofolio</a>
+      </div>
+
+      <div class="menu" id="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skill</a>
+        <a href="#projects">Project</a>
+        <a href="#certificates">Sertifikat</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-controls="drawer" aria-expanded="false">
+        <span></span>
+      </button>
     </nav>
   </header>
-  <section id="home" class="section">
-    <div class="container">
-        <div class="about-text">
-            <div class="home-img">
-                <img src="./image/WhatsApp Image 2025-02-20 at 20.06.03_0c2cface.jpg" alt="Foto Profil">
-            </div>
-            <div class="typing-container">
-                <h1 class="typing-text">Hello!</h1>
-                <p class="sub-text">I am Junior Software Engineer</p>
-            </div>
-        </div>
-    </div>
-</section>
 
-  <section id="about" class="section">
-    <div class="container">
-      <div class="about-text">
-        <h1 style="color: rgb(3, 255, 11);"><b>ABOUT ME</b></h1>
-        <p  style="color: white;">Hallo Nama Saya <b>Fadio Zico Fareszy.</b>Saya adalah siswa SMK Telkom Sidoarjao jurusan TJAT <i>(Teknik Jaringan Akses Telokomunikasi)</i> dan DTP <i>(Digital Talent Program)</i><b> HACKER</b>. Saya memiliki ketertarikan di bidang Jaringan, komputer, dan programming.</p>
+  <!-- Hero -->
+  <section id="home" class="hero grid reveal">
+    <div class="headshot">
+      <img class="avatar" src="./image/WhatsApp Image 2025-02-20 at 20.06.03_0c2cface.jpg" alt="Foto profil Fadio" />
+    </div>
+    <div>
+      <span class="badge"><i class="fa-solid fa-circle-check"></i> Available for collaboration</span>
+      <h1 class="title typing">Hello, My Name Fadio Zico Fareszy <span id="typeTarget"></span><span class="caret"></span></h1>
+      <p class="subtitle">I'M Junior Frond End Developer And Cyber Security Enthussiast</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects"><i class="fa-solid fa-rocket"></i> SHOW PROJECT </a>
+        <a class="btn ghost"   href="#contact"><i class="fa-solid fa-envelope"></i> CONTACT ME</a>
       </div>
     </div>
   </section>
 
-  <section id="skills" class="section">
-    <h1 style="color: rgb(0, 255, 157);"><b>MY SKILL</b></h1>
-    <h4 style="color: rgb(255, 230, 0);  padding-bottom: 10px;" ><b>Hard Skill</b></h4>
-    <div class="skills-content">
-      <div class="skill-card">HTML & CSS</div>
-      <div class="skill-card">Javascript</div>
-      <div class="skill-card">PHP</div>
-      <div class="skill-card">React Native</div>
-      <div class="skill-card">Cisco</div>
-      <div class="skill-card">AutoCad</div>
-    </div>
-    </div>
-    <h4 style="color: #a0ae23;  padding-bottom: 10px;"><b>Soft Skill</b></h4>
-    <div class="skills-content">
-      <div class="skill-soft">Mampu Baradaptasi dengan Baik</div>
-      <div class="skill-soft">Mampu Beromunikasi dengan Baik</div>
-      <div class="skill-soft">Mampu Berkolaboarsi degan baik</div>
-    </div>
-  </section>
-  <section id="projects" class="section">
-    <h1 style="color: rgb(3, 205, 255);"><b>PROJECTS</b></h1>
-    <div class="projects-content">
-      <div class="project-card">
-        <h2>Kuliner App</h2>
-        <div style="text-align: justify;">
-          Saya Membuat aplikasi ini menggunakan framework React Native bertema Makanan dan Minuman Indonesia. Aplikasi ini bertujuan untuk memperkenalkan makanan dan minuman di berbagai pulau yang berada di Indonesia.
-        </div>
-        <img src="./image/Kuliner App.jpg" alt="Foto Profil" style="height: 500px; width: 250px;">
-        <button><a href="https://github.com/ZicoFares23/Kuliner_App">Details</a></button>
-      </div>
-      <div class="project-card">
-        <h2>Codimy</h2>
-        <div style="text-align: justify;">
-          Hasil Mockup dan prototype dari aplikasi Codimy. Codimy adalah sebuah aplikasi bimbel coding online yang dimana kita akan diajarkan dari tingkat dasar hingga mahir. Aplikasi ini memiliki fitur video dan e-materi dalam setiap pembelajarannya.
-        </div>
-        <img src="./image/codimy.png" alt="Foto Profil" style="height: 480px; width: 280px;">
-        <button><a href="https://www.figma.com/proto/jBFpUIcTvDJDUwQVLS4DO0/UI%2FUX?t=jzbC1bDfdi9Hd1gj-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=2-2&starting-point-node-id=2%3A2">Details</a></button>
-      </div>
-      <div class="project-card">
-        <h2>Coffe Day</h2>
-        <div style="text-align: justify;">
-          Coffe Day adalah Website yang bertujuan untuk menampilkan produk dan layanan yang ditawarkan. Saya Membuat Website ini menggunakan HTML dan CSS.
-        </div>
-        <img src="./image/website-coffe.png" alt="Foto Profil" style="height: 200px; width: 300px;">
-        <button><a href="https://github.com/ZicoFares23/Coffee-Shop">Details</a></button>
-      </div>
-    </div>
-</section>
-  <section id="certificates" class="section">
-    <h1 style="color: rgb(255, 179, 3);"><b>CERTIFICATES</b></h1>
-    <div class="certificates-container">
-      <img src="./image/Sertifikat Attendance Pelatihan Cyber Security-page-001.jpg" alt="Sertifikat Attendance Pelatihan Cyber Security" class="certificate">
-      <img src="./image/Sertifikat-Fadio Z. F-page-001.jpg" alt="Workshop Web Development 101" class="certificate">
-      <img src="./image/Fadio Zico Fareszy - E-Certif SC UI-UX Design Introduction January 2024-page-001.jpg" alt="E-Certif SC UI-UX Design" class="certificate">
-      <img src="./image/FADIO-ZICO-FARESZY-Linux-Dasar-Sertifikat-Linux-Dasar-LMS-ID-Networkers-page-001.jpg" alt="Linux-Dasar-Sertifikat" class="certificate">
+    <!-- Mobile Drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="backdrop" id="drawerBackdrop" tabindex="-1" aria-label="Tutup menu"></div>
+    <aside class="panel" role="dialog" aria-modal="true">
+      <a href="#home" class="d-link">Home</a>
+      <a href="#about" class="d-link">About Me</a>
+      <a href="#skills" class="d-link">Skill</a>
+      <a href="#projects" class="d-link">Project</a>
+      <a href="#certificates" class="d-link">Sertifikat</a>
+      <a href="#contact" class="d-link">Contact</a>
+    </aside>
   </div>
+
+  <!-- About -->
+  <section id="about" class="reveal">
+    <h2 class="title" style="font-size:28px">About Me</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Siapa Saya?</h3>
+        <p class="subtitle">Nama Saya adalah Fadio Zico Faresy, nama panggilan saya adalah Fadio / Fadszy. Saya adalah Siswa SMK Telkom Sidoarjo (TJAT & DTP). Tertarik pada jaringan, komputer, dan pemrograman.</p>
+      </article>
+      <article class="card">
+        <h3>Hobi Saya?</h3>
+        <p class="subtitle">Habi saya adalah sepak bola (club favorite: Fc Barcelona dan fovorite player: Frenki de jong dan lionel messi) dan Bermain game(Football Manager) </p>
+      </article>
+       </article>
+      <article class="card">
+        <h3>Makanan Favorite?</h3>
+        <p class="subtitle">Makanan Favorite saya adalah indomie, mie ayam, bakso, dan soto lamongan</p>
+      </article>
+    </div>
   </section>
 
-  <body>
-    <section id="contact" class="section">
-      <h1><b>CONTACT</b></h1>
-      
-      <div class="contact-icons" style="display: flex; gap: 15px; align-items: center;">
-          <a href="mailto:fadiozico78@gmail.com" style="color: rgb(255, 3, 3);">
-              <i class="fas fa-envelope"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/fadiozf/" target="_blank" style="color: rgb(3, 83, 255);">
-              <i class="fab fa-linkedin"></i>
-          </a>
-          <a href="https://github.com/ZicoFares23" target="_blank" style="color: rgb(255, 255, 255);">
-              <i class="fab fa-github"></i>
-          </a>
-      </div>
+  <!-- Skills -->
+  <section id="skills" class="reveal">
+    <h2 class="title" style="font-size:28px">Keahlian</h2>
+    <h4 style="margin:.2rem 0 .8rem; color:#11acff">Hard Skills</h4>
+    <div class="chips" aria-label="Hard skills">
+      <span class="chip">HTML</span>
+       <span class="chip">CSS</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">PHP</span>
+      <span class="chip">React Native</span>
+    </div>
+    <h4 style="margin:1.4rem 0 .8rem; color:#11acff">Soft Skills</h4>
+    <div class="chips" aria-label="Soft skills">
+      <span class="chip">Adaptif</span>
+      <span class="chip">Komunikatif</span>
+      <span class="chip">Kolaboratif</span>
+    </div>
   </section>
-  <script src="./javascript/index.js"></script>
+
+  <!-- Projects -->
+  <section id="projects" class="reveal">
+    <h2 class="title" style="font-size:28px">My Project</h2>
+    <div class="projects">
+      <article class="project">
+        <img src="./image/Kuliner App.jpg" alt="Mockup Kuliner App" />
+        <div class="p-body">
+          <h3 class="p-title">Kuliner App</h3>
+          <p class="p-desc">Aplikasi React Native bertema kuliner Nusantara untuk mengenalkan makanan/minuman di berbagai pulau Indonesia.</p>
+        </div>
+        <div class="p-actions">
+          <a class="icon-btn" href="https://github.com/ZicoFares23/Kuliner_App" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="./image/codimy.png" alt="Prototype Codimy" />
+        <div class="p-body">
+          <h3 class="p-title">Codimy</h3>
+          <p class="p-desc">Mockup & prototype aplikasi bimbel coding online (video, e-materi) dari dasar sampai mahir.</p>
+        </div>
+        <div class="p-actions">
+          <a class="icon-btn" href="https://www.figma.com/proto/jBFpUIcTvDJDUwQVLS4DO0/UI%2FUX?t=jzbC1bDfdi9Hd1gj-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=2-2&starting-point-node-id=2%3A2" target="_blank" rel="noopener">Figma <i class="fa-brands fa-figma"></i></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="./image/website-coffe.png" alt="Tangkapan layar website Coffee Day" />
+        <div class="p-body">
+          <h3 class="p-title">Coffee Day</h3>
+          <p class="p-desc">Website katalog produk & layanan menggunakan HTML & CSS dengan fokus pada copy dan CTA.</p>
+        </div>
+        <div class="p-actions">
+          <a class="icon-btn" href="https://github.com/ZicoFares23/Coffee-Shop" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="reveal">
+    <h2 class="title" style="font-size:28px">Sertifikat</h2>
+    <div class="certs" id="certGrid">
+      <a class="cert" href="./image/Sertifikat Attendance Pelatihan Cyber Security-page-001.jpg" data-cert>
+        <img src="./image/Sertifikat Attendance Pelatihan Cyber Security-page-001.jpg" alt="Pelatihan Cyber Security" />
+      </a>
+      <a class="cert" href="./image/Sertifikat-Fadio Z. F-page-001.jpg" data-cert>
+        <img src="./image/Sertifikat-Fadio Z. F-page-001.jpg" alt="Workshop Web Development 101" />
+      </a>
+      <a class="cert" href="./image/Fadio Zico Fareszy - E-Certif SC UI-UX Design Introduction January 2024-page-001.jpg" data-cert>
+        <img src="./image/Fadio Zico Fareszy - E-Certif SC UI-UX Design Introduction January 2024-page-001.jpg" alt="UI/UX Design Intro" />
+      </a>
+      <a class="cert" href="./image/FADIO-ZICO-FARESZY-Linux-Dasar-Sertifikat-Linux-Dasar-LMS-ID-Networkers-page-001.jpg" data-cert>
+        <img src="./image/FADIO-ZICO-FARESZY-Linux-Dasar-Sertifikat-Linux-Dasar-LMS-ID-Networkers-page-001.jpg" alt="Linux Dasar" />
+      </a>
+    </div>
+  </section>
+
+  <dialog id="lightbox" class="lightbox">
+  <img id="lightImg" alt="certificate preview">
+  <button id="backBtn" class="back-btn">Back</button>
+</dialog>
+
+  <!-- Contact -->
+  <section id="contact" class="reveal">
+    <h2 class="title" style="font-size:28px">Contact</h2>
+    <div class="contact-list">
+      <a class="icon-btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=fadiozico78@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/fadiozf/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      <a class="icon-btn" href="https://github.com/ZicoFares23" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="y"></span> Fadio Zico Fareszy
+  </footer>
+
+  <dialog id="lightbox" style="border:none; padding:0; background:transparent">
+    <div style="position:fixed; inset:0; background:#000a; display:grid; place-items:center; padding:20px">
+      <img id="lightImg" alt="Pratinjau sertifikat" style="max-width:min(1100px,95vw); max-height:90vh; border-radius:14px; border:1px solid #1e2a46; box-shadow:var(--shadow); background:#0e1627" />
+    </div>
+  </dialog>
+
+  <script src="./javascript/index.js">
+  </script>
 </body>
 </html>
